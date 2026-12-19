@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UNO FRIENDS</string>
+    <string name="title_activity_main">UNO FRIENDS</string>
+    <string name="package_name">com.unofriends.lan</string>
+    <string name="custom_url_scheme">com.unofriends.lan</string>
+</resources>

@@ -1,0 +1,18 @@
+{
+	"appId": "com.unofriends.lan",
+	"appName": "UNO FRIENDS",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 900,
+			"launchAutoHide": true,
+			"backgroundColor": "#063a2a",
+			"androidSplashResourceName": "splash",
+			"showSpinner": false
+		}
+	}
+}
